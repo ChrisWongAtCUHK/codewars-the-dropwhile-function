@@ -1,0 +1,1 @@
+# [The dropWhile Function](https://www.codewars.com/kata/54f9c37106098647f400080a/solutions/csharp)
